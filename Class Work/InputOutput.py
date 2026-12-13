@@ -1,0 +1,15 @@
+print("Enter first number : ")
+no1 = input()
+print("Enter second number : ")
+no2 = input()
+print("Addition = ",no1+no2)
+
+print("It will concatenate the numbers as the input() by default takes string value") 
+print("+ operator is used for concatenation")
+print("\nAfter typcasting the numbers into int :\n")
+
+print("Enter first number : ")
+no1 = int(input())
+print("Enter second number : ")
+no2 = int(input())
+print("Addition = ",no1+no2)
