@@ -10,8 +10,5 @@ def main():
     print("Filtered Data : ",fData)
     
 
-
-
-    
 if __name__ == "__main__":
     main()
