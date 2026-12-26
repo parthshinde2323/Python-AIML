@@ -15,8 +15,8 @@ def sum_odd(no):
 def main():
     start_time = time.perf_counter()
 
-    sum_even(2500000000)
-    sum_odd(2500000000)
+    sum_even(25000000)
+    sum_odd(25000000)
     end_time = time.perf_counter()
 
     print(f"Total time taken {end_time-start_time:.4f} seconds.")
